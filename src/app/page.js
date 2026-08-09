@@ -9,7 +9,6 @@ const personJsonLd = {
   jobTitle: "Hospitalist and biomedical engineer",
   url: "https://floviken.se",
   description: "A physician building small AI tools for clinical problems.",
-  sameAs: ["https://www.linkedin.com/in/richard-ahroon-md/"],
 };
 
 const tileBase = {
