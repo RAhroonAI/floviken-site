@@ -24,16 +24,19 @@ export default function About() {
         color: '#3a3a3a',
       }}>
         <p style={{ margin: '0 0 1rem 0' }}>
-          I&apos;m Richard Ahroon, a board certified internist and hospitalist based in Karlstad, Sweden, with an active part-time clinical practice in the US. Dual US and Swedish citizen, trained in biomedical engineering before medicine.
+          I&apos;m Richard Ahroon, a board certified internist and hospitalist based in Karlstad, Sweden, with an active part time clinical practice in the United States. I&apos;m a dual Swedish and U.S. citizen and trained in bioengineering before medicine.
         </p>
         <p style={{ margin: '0 0 1rem 0' }}>
-          My daily work is inpatient hospital medicine: admissions, cross cover, ICU co management, point of care ultrasound, the full arc of an acute care stay.
+          For the past 13 years, my clinical work has centered on acute inpatient medicine: admissions, cross cover, ICU co management, point of care ultrasound, multidisciplinary decision making, and the full arc of an acute hospital stay.
         </p>
         <p style={{ margin: '0 0 1rem 0' }}>
-          Floviken.se is where I build experiments at the intersection of medicine, AI, and bioengineering. The tools have reached a point where a physician can take an idea, write the code, put coding agents to work, and build a working experiment, whether that&apos;s an EMR workflow or a simulator for red blood cell metabolism. It&apos;s a fascinating space, and I&apos;m having a lot of fun in it.
+          Floviken is an independent laboratory where I explore how AI, biomedical data, and software can support real clinical work. The projects begin with problems I encounter or questions that interest me as a physician. They range from information lost across an EHR workflow to evidence retrieval, clinical decision support, and models of human physiology.
+        </p>
+        <p style={{ margin: '0 0 1rem 0' }}>
+          I build these projects to understand where new technology can genuinely help clinicians, where it cannot, and how medical judgment, evidence, and patient safety should remain central as these tools develop.
         </p>
         <p style={{ margin: 0 }}>
-          Personal work on personal time, not used in patient care, views my own.
+          Personal work on personal time. Not used in patient care. Views my own.
         </p>
       </div>
 
