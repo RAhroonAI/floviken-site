@@ -24,16 +24,13 @@ export default function About() {
         color: '#3a3a3a',
       }}>
         <p style={{ margin: '0 0 1rem 0' }}>
-          I&apos;m Richard Ahroon, a board certified internist and hospitalist based in Karlstad, Sweden, with an active part time clinical practice in the United States. I&apos;m a dual Swedish and U.S. citizen and trained in bioengineering before medicine.
+          I&apos;m Richard Ahroon, a board certified internist and hospitalist based in Karlstad, Sweden, with an active part time clinical practice in the United States. I&apos;m a dual U.S. and Swedish citizen and trained in bioengineering before medicine.
         </p>
         <p style={{ margin: '0 0 1rem 0' }}>
-          For the past 13 years, my clinical work has centered on acute inpatient medicine: admissions, cross cover, ICU co management, point of care ultrasound, multidisciplinary decision making, and the full arc of an acute hospital stay.
+          My daily work is inpatient hospital medicine: admissions, cross cover, ICU co management, point of care ultrasound, and the full arc of an acute care stay.
         </p>
         <p style={{ margin: '0 0 1rem 0' }}>
-          Floviken is an independent laboratory where I explore how AI, biomedical data, and software can support real clinical work. The projects begin with problems I encounter or questions that interest me as a physician. They range from information lost across an EHR workflow to evidence retrieval, clinical decision support, and models of human physiology.
-        </p>
-        <p style={{ margin: '0 0 1rem 0' }}>
-          I build these projects to understand where new technology can genuinely help clinicians, where it cannot, and how medical judgment, evidence, and patient safety should remain central as these tools develop.
+          Floviken is where I build experiments at the intersection of medicine, AI, and bioengineering. The projects start with problems I encounter or questions that interest me as a physician, from EMR workflows and clinical decision support to models of human physiology. I use them to explore where new technology can genuinely help clinicians, where it cannot, and how medical judgment and evidence should remain central as these tools develop.
         </p>
         <p style={{ margin: 0 }}>
           Personal work on personal time. Not used in patient care. Views my own.
