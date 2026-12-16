@@ -234,6 +234,29 @@ export const tiles = {
     `,
   },
 
+  mirage: {
+    name: "Mirage",
+    oneLiner: "Does the model read the data, or recite the literature?",
+    tag: "10 · LIVE",
+    verb: "Read the result.",
+    sub: "A null result, published anyway.",
+    href: "/mirage",
+    external: false,
+    bg: "#2E2419",
+    color: "#E4D5BC",
+    tagColor: "#E4D5BC",
+    subColor: "#A8937A",
+    glyph: `
+      <circle cx="200" cy="168" r="46" fill="#E0A85C" opacity="0.85"/>
+      <line x1="70" y1="214" x2="330" y2="214" stroke="#A8937A" stroke-width="1.4" opacity="0.55"/>
+      <rect x="156" y="226" width="88" height="7" rx="3.5" fill="#E0A85C" opacity="0.5"/>
+      <rect x="148" y="243" width="104" height="6" rx="3" fill="#E0A85C" opacity="0.36"/>
+      <rect x="164" y="259" width="72" height="6" rx="3" fill="#E0A85C" opacity="0.26"/>
+      <rect x="140" y="275" width="120" height="5" rx="2.5" fill="#E0A85C" opacity="0.17"/>
+      <rect x="170" y="290" width="60" height="5" rx="2.5" fill="#E0A85C" opacity="0.1"/>
+    `,
+  },
+
   signal: {
     name: "Send a signal",
     oneLiner: "Working on something nearby? Let’s talk.",

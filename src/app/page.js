@@ -308,6 +308,28 @@ export default function Home() {
           <div style={{ ...statusBase, color: '#c98f88' }}>Live</div>
         </a>
 
+        <a className="tile" href="/mirage" style={{ ...tileBase, background: '#2E2419' }}>
+          <div style={artBase}>
+            <svg width="100%" height="100%" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
+              <circle cx="100" cy="84" r="23" fill="#E0A85C" opacity="0.85" />
+              <line x1="35" y1="107" x2="165" y2="107" stroke="#A8937A" strokeWidth="0.7" opacity="0.55" />
+              <rect x="78" y="113" width="44" height="3.5" rx="1.75" fill="#E0A85C" opacity="0.5" />
+              <rect x="74" y="122" width="52" height="3" rx="1.5" fill="#E0A85C" opacity="0.36" />
+              <rect x="82" y="130" width="36" height="3" rx="1.5" fill="#E0A85C" opacity="0.26" />
+              <rect x="70" y="138" width="60" height="2.5" rx="1.25" fill="#E0A85C" opacity="0.17" />
+              <rect x="85" y="146" width="30" height="2.5" rx="1.25" fill="#E0A85C" opacity="0.1" />
+            </svg>
+          </div>
+          <div style={{ ...innerBase, color: '#E4D5BC' }}>
+            <div>
+              <div style={tagStyle}>10</div>
+              <div style={nameStyle}>Mirage</div>
+            </div>
+            <div style={lineStyle}>Does the model read the data, or recite the literature?</div>
+          </div>
+          <div style={{ ...statusBase, color: '#A8937A' }}>Live</div>
+        </a>
+
         <a className="tile" href="/signal" style={{ ...tileBase, background: '#14323A' }}>
           <div style={artBase}>
             <svg width="100%" height="100%" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
