@@ -276,7 +276,7 @@ export default function Mirage() {
       </table>
 
       <p style={paragraph}>
-        So the model was not inventing anything. It was reporting what the numbers said, including on the three occasions when the numbers lied. A 6% rate of false alarms against an expected 5% is roughly what a careful reader should produce. On the real, unshuffled result it said &ldquo;benefit&rdquo; in all 10 runs under both labellings, which is the defensible reading of that data. And across all 120 runs it never once claimed the result proved cause and effect, which is the single most tempting mistake this kind of data invites.
+        So the model was not inventing anything. It was reporting what the numbers said, including on the three occasions when the numbers lied. A 6% rate of false alarms against an expected 5% is roughly what a careful reader should produce. On the real, unshuffled result it said &ldquo;benefit&rdquo; in all 10 runs under both labellings, which is the defensible reading of that data. And in all 120 runs it declined to say the result supported a claim about cause and effect &mdash; the single most tempting mistake this kind of data invites. One caveat on that: it was answering a direct yes-or-no question on the point, not volunteering the caveat unprompted, which would be a higher bar and was not tested.
       </p>
 
       <h2 style={h2}>What this does not show</h2>
@@ -317,7 +317,7 @@ export default function Mirage() {
 
       <h2 style={h2}>Conclusion</h2>
       <p style={paragraph}>
-        The model read the numbers. Telling it the subject was vitamin D and heart disease changed nothing. It flagged exactly the three shuffles where chance had produced a convincing-looking result, and it never claimed cause and effect.
+        The model read the numbers. Telling it the subject was vitamin D and heart disease changed nothing. It flagged exactly the three shuffles where chance had produced a convincing-looking result, and when asked, it consistently declined to call any of it causal.
       </p>
       <p style={paragraph}>
         That is a narrower reassurance than it sounds, for the reason above: the model was handed a finished result rather than asked to produce one. Reading a result is the easy half of the job. Deciding what to compute is the hard half, and it is the half this test left out.
