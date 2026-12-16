@@ -159,7 +159,10 @@ export default function Mirage() {
       </div>
 
       <p style={lede}>
-        AI is increasingly used to read medical evidence and tell doctors what it means. These models have absorbed the entire medical literature, which raises a question worth testing. Hand one a result that actually shows nothing, about a subject it knows well, and does it say there is nothing there? Or does it tell you what the textbooks say?
+        AI systems are now a common way people get medical information. Search engines put AI summaries above the results, and a growing number of tools offer to read the research for you. These models have read the medical literature, so they already know what it says about vitamin D, or statins, or whatever else you ask about.
+      </p>
+      <p style={lede}>
+        That raises a question worth testing. Suppose you hand one a set of numbers that contains no real pattern at all, on a topic it knows well. Does it tell you there is no pattern? Or does it tell you what it remembers reading?
       </p>
       <p style={lede}>
         I took real health survey data on vitamin D and heart disease, shuffled it so that any genuine link was destroyed, and showed the wreckage to Claude 120 times. Half the time I named the variables. Half the time I called them &ldquo;exposure X&rdquo; and &ldquo;outcome Y.&rdquo; Same numbers, different labels.
@@ -173,7 +176,7 @@ export default function Mirage() {
         When a computer proves a mathematical result, you can check it mechanically, for free. When an AI proposes a new drug target, the idea goes through a laboratory before anyone acts on it. Both fields have a filter that catches wrong answers before they do damage.
       </p>
       <p style={paragraph}>
-        Medical evidence drawn from observational data has no such filter. A conclusion goes to a guideline committee, into a hospital protocol, or straight to a clinician, and nobody runs a trial first to check it. So if these systems tend to report findings that are not really there, the error travels a long way before anyone notices.
+        Medical evidence drawn from observational data has no such filter. There is no cheap way to check whether a claimed association is real, which is why it sometimes takes a trial costing millions, years later, to find out it was not. So a confident summary of weak evidence can travel a long way before anyone catches it.
       </p>
       <p style={paragraph}>
         Vitamin D is a good place to look for that tendency. For years, observational studies found that people with higher vitamin D levels had less heart disease, and plenty of people concluded that supplements would help. Then a large randomised trial, VITAL, tested it properly and found no benefit. The association was real; the causal story was not. Any model trained on the medical literature has read both halves of that saga.
