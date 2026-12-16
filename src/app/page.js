@@ -360,6 +360,20 @@ export default function Home() {
         </a>
 
       </div>
+
+      <p style={{
+        fontFamily: '"Inter", -apple-system, sans-serif',
+        fontSize: '11px',
+        lineHeight: 1.6,
+        letterSpacing: '0.02em',
+        color: '#a09a8e',
+        textAlign: 'center',
+        maxWidth: '620px',
+        margin: '0 auto',
+        padding: '0 2rem 2.5rem',
+      }}>
+        Experiments run against a synthetic chart. Not clinical software, and not used in patient care.
+      </p>
     </main>
   );
 }
