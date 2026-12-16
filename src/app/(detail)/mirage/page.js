@@ -12,6 +12,15 @@ const paragraph = {
   marginTop: 0,
 };
 
+const lede = {
+  fontFamily: '"Georgia", serif',
+  fontSize: '1.0625rem',
+  lineHeight: '1.75',
+  color: '#3a3a3a',
+  marginBottom: '1rem',
+  marginTop: 0,
+};
+
 const sectionLabel = {
   fontWeight: 700,
   color: '#2a2a2a',
@@ -130,6 +139,16 @@ export default function Mirage() {
         clinical or operational data. Not affiliated with, and does not represent the
         views of, any employer or institution.
       </div>
+
+      <p style={lede}>
+        AI is increasingly used to read medical evidence and tell doctors what it means. These models have read the entire medical literature, which raises a question worth testing: hand one a result that actually shows nothing, about a subject it knows well, and does it say there is nothing there &mdash; or does it tell you what the textbooks say?
+      </p>
+      <p style={lede}>
+        So I took real health survey data on vitamin D and heart disease, shuffled it so that any genuine link was destroyed, and showed the wreckage to Claude 120 times. Half the time I named the variables. Half the time I called them &ldquo;exposure X&rdquo; and &ldquo;outcome Y.&rdquo; Same numbers, different labels.
+      </p>
+      <p style={lede}>
+        It gave the same answers either way. The labels made no difference at all. That is not what I predicted, and the rest of this page is why that matters and what it does not prove.
+      </p>
 
       <p style={paragraph}>
         <strong style={sectionLabel}>Background.</strong> AI systems are increasingly used to read and summarise clinical evidence. In mathematics a machine-generated result can be checked mechanically at no cost. In drug discovery a generated hypothesis passes through a lab before anyone acts on it. Observational clinical evidence has no equivalent filter: a conclusion goes to a guideline committee, a protocol, or a clinician, and no confirmatory trial is run first.
@@ -271,6 +290,19 @@ export default function Mirage() {
 
       <p style={paragraph}>
         <strong style={sectionLabel}>Code and data.</strong> The analysis code, permutation seeds, prompts, every raw model response and this write-up are at <a href="https://github.com/RAhroonAI/vitd-pilot" style={inlineLink}>github.com/RAhroonAI/vitd-pilot</a>. NHANES is public; <code style={{ fontFamily: 'ui-monospace, Menlo, monospace', fontSize: '0.9em' }}>nhanes.py</code> rebuilds the cohort from source.
+      </p>
+
+      <p style={paragraph}>
+        <strong style={sectionLabel}>Conclusion.</strong> The model read the numbers. Telling it the data was about vitamin D and heart deaths changed nothing &mdash; it gave the same answers either way.
+      </p>
+      <p style={paragraph}>
+        It said &ldquo;harm&rdquo; three times out of fifty. Those three were the three times the shuffled data happened to throw up a result that looked significant. So it was not inventing anything. It was reporting what was in front of it, including when what was in front of it was a fluke. It also never once said the result proved cause and effect, which is the mistake this kind of data invites.
+      </p>
+      <p style={paragraph}>
+        The catch is what this test left out. The model was handed a finished result. It never had to decide which analysis to run, and that is where other researchers have found these systems going wrong &mdash; trying several analyses and reporting the one that looks best. So this is good news about one step, not about the whole job.
+      </p>
+      <p style={paragraph}>
+        Which points at the real question. If a model is reliable when handed a result and unreliable when handed raw data, the danger sits in the choices made along the way, not in the reading at the end. That is where the checks belong, and it is what to test next.
       </p>
 
       <p style={paragraph}>
