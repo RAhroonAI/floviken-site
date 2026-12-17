@@ -2,151 +2,92 @@ import { tileMetadata, tiles } from "@/app/_components/tile-data";
 import { ClosingTile, BackLink } from "@/app/_components/ActionTile";
 
 export const metadata = tileMetadata("abyss", {
-  description: "Could a species new to science already be on camera? Compare real deep-sea sightings with AI and follow the evidence from three NOAA dives.",
+  description: "ABYSS uses AI to compare deep-sea video with photographs from other dives, searching for animals that scientists have yet to identify.",
 });
 
 const observatory = tiles.abyss.href;
-const label = {
-  font: '0.75rem/1.5 "Inter", -apple-system, sans-serif',
-  letterSpacing: '0.15em', color: '#496766', textTransform: 'uppercase',
-  marginBottom: '0.5rem',
-};
-const paragraph = { margin: '0 0 1rem' };
-const link = { color: '#215957', textDecoration: 'underline', textUnderlineOffset: '4px' };
-const small = { font: '0.875rem/1.65 "Inter", -apple-system, sans-serif', color: '#505958' };
 const styles = `
-.abyss-demo {margin:1.55rem 0 .6rem;border-radius:16px;background:#0b2132;color:#fff;overflow:hidden;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Inter",sans-serif}
-.abyss-demo .switch {position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:6px}
-.abyss-demo input {position:absolute;width:1px;height:1px;left:8px;top:8px;opacity:0}
-.abyss-demo label {font-size:14px;color:#c7dbe3;text-align:center;padding:12px 0;cursor:pointer;border-bottom:2px solid transparent}
-.abyss-demo label:hover,.abyss-demo input:checked+label {color:#8bf1da;border-color:#8bf1da}
-.abyss-demo input:focus-visible+label {outline:2px solid #fff;outline-offset:-4px}
-.abyss-demo figure {grid-column:1/-1;display:none;margin:0}
-#abyss-one:checked~.first-view,#abyss-two:checked~.match-view,#abyss-three:checked~.notes-view {display:block}
-.abyss-demo img {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.abyss-demo img.first-shot {object-position:72% 50%}
-.abyss-demo figcaption {padding:17px 21px;color:#deebee}
-.abyss-demo b {display:block;font-weight:500;letter-spacing:.065em;color:#91ecd9;font-size:12px;text-transform:uppercase;margin-bottom:7px}
-.abyss-demo a {color:#91ecd9;text-underline-offset:3px;text-decoration:underline}
-.abyss-demo .notes-view img {width:50%;object-fit:cover;aspect-ratio:1.4}
-.abyss-actions {display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin:1.15rem 0 2.4rem;font:15px/1.4 -apple-system,BlinkMacSystemFont,"Inter",sans-serif}
-.abyss-primary {padding:13px 20px;border-radius:9px;color:white;background:#15494b;text-decoration:none}
-.abyss-primary:hover {background:#0b3536}
-.abyss-story {border-top:1px solid #d6d7ce;padding:16px 0}
-.abyss-story summary {cursor:pointer;list-style:none;display:flex;align-items:center;gap:16px;line-height:1.3}
-.abyss-story summary::-webkit-details-marker {display:none}
-.abyss-story summary::after {content:"+";font:24px/1 Georgia;color:#215957;margin-left:auto}
-.abyss-story[open] summary::after {content:"−"}
-.abyss-story summary img {width:25%;aspect-ratio:1.55;object-fit:cover;border-radius:8px}
-.abyss-story summary small {display:block;color:#546d6b;font:12px/1.5 -apple-system,BlinkMacSystemFont,"Inter",sans-serif;margin-bottom:4px}
-.abyss-story p {margin:1rem 0 0}
-@media (max-width:500px){
-.abyss-demo label {font-size:13px}
-.abyss-demo figure>a img {aspect-ratio:1.5}
-.abyss-demo figcaption {padding:15px 16px}
-.abyss-actions {font-size:14px;gap:12px 16px}
-.abyss-primary {padding:13px 15px}
-.abyss-story summary {gap:10px;font-size:16px}
+.abyss {font:1.08rem/1.65 Georgia,serif;color:#304046}
+.abyss h1,.abyss h2,.abyss p {margin:0}
+.abyss h1,.abyss h2 {font-family:Georgia,serif;font-weight:400;color:#112e39;letter-spacing:-.03em;text-wrap:balance}
+.abyss h1 {font-size:clamp(2rem,5vw,2.7rem);line-height:1.12;margin:.6rem 0 1.15rem}
+.abyss h2 {font-size:clamp(1.42rem,3.8vw,1.8rem);line-height:1.25;margin:.55rem 0 .85rem}
+.abyss .overline,.abyss .actions,.abyss figcaption,.abyss .source,.abyss dl {font-family:"Inter",-apple-system,BlinkMacSystemFont,sans-serif}
+.abyss .overline {font-size:.75rem;line-height:1.5;text-transform:uppercase;letter-spacing:.15em;color:#446766}
+.abyss .pairing {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:#1a3b4a;border-radius:14px;overflow:hidden;margin:1.5rem 0 .55rem}
+.abyss figure {margin:0;background:#0b2232;min-width:0}
+.abyss .pairing video,.abyss .pairing img {display:block;width:100%;height:auto;aspect-ratio:1.44;object-fit:cover;background:#041329}
+.abyss .pairing video {object-position:58% center}
+.abyss figcaption {color:#dae9ee;font-size:.81rem;line-height:1.45;padding:13px 15px}
+.abyss figcaption span {font-size:.7rem;display:block;color:#9be6d6;text-transform:uppercase;letter-spacing:.1em;margin-bottom:3px}
+.abyss .source {font-size:.78rem;color:#596667;line-height:1.5}
+.abyss .actions {display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:1.4rem 0 2.3rem;font-size:.94rem}
+.abyss .textLink {color:#1b585a;text-decoration:underline;text-underline-offset:4px}
+.abyss .primary {background:#164a4c;color:white;border-radius:9px;padding:12px 18px;text-decoration:none}
+.abyss .primary:hover {background:#0b3536}
+.abyss .section {border-top:1px solid #d6d7ce;padding-top:1.55rem;margin-top:1.65rem}
+.abyss dl {margin:1rem 0 1.45rem;font-size:.95rem;line-height:1.55}
+.abyss dl div {display:grid;grid-template-columns:6.25rem 1fr;gap:10px;padding:12px 0;border-bottom:1px solid #dedfd9}
+.abyss dt {font-weight:550;color:#215755}
+.abyss dd {margin:0}
+.abyss .study {margin-top:1rem}
+@media (max-width:530px) {
+ .abyss .pairing {grid-template-columns:1fr}
+ .abyss .pairing video,.abyss .pairing img {aspect-ratio:16/9;object-fit:contain}
+ .abyss figcaption {display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding:9px 13px}
+ .abyss figcaption span {margin:0}
+ .abyss dl div {grid-template-columns:1fr;gap:4px}
+ .abyss .actions {gap:12px 18px;font-size:.9rem}
 }
 `;
 
-function DiveViewer() {
-  return (
-    <div className="abyss-demo">
-      <div className="switch" role="radiogroup" aria-label="Investigate a comb jelly">
-        <input id="abyss-one" name="abyss-view" type="radio" defaultChecked />
-        <label htmlFor="abyss-one">Dive photo</label>
-        <input id="abyss-two" name="abyss-view" type="radio" />
-        <label htmlFor="abyss-two">AI match</label>
-        <input id="abyss-three" name="abyss-view" type="radio" />
-        <label htmlFor="abyss-three">The evidence</label>
-        <figure className="first-view">
-          <a href={observatory + "#frame/8-80"}>
-            <img className="first-shot" src={observatory + "f80.jpg"} alt="Two white shapes inside the faint outline of a comb jelly" />
-          </a>
-          <figcaption>
-            <b>North Pacific · 1,203 m · April 2025</b>
-            Start with the two white shapes. Can you trace the outline of a single animal around them? Choose <em>AI match</em> to see what turned up on another dive.
-          </figcaption>
-        </figure>
-        <figure className="match-view">
-          <a href={observatory + "#frame/1-206"}>
-            <img src={observatory + "d1/f206.jpg"} alt="A translucent body with a dark tip and two lobes in the water off Alaska" />
-          </a>
-          <figcaption>
-            <b>Off Kodiak, Alaska · 302 m · July 2023</b>
-            This was the AI’s closest match from a different dive. Follow the bright curves to the two lobes at the bottom. What looks different inside?
-          </figcaption>
-        </figure>
-        <figure className="notes-view">
-          <div style={{ display: "flex" }}>
-            <img className="first-shot" src={observatory + "f80.jpg"} alt="Comb jelly in 2025" />
-            <img src={observatory + "d1/f206.jpg"} alt="The 2023 comparison" />
-          </div>
-          <figcaption>
-            <b>Open question · The comb jelly</b>
-            NOAA scientists collected the animal on the left and flagged it as a possible new species. The <a href="https://n2t.net/ark:/65665/375d2827d-c449-4928-90e4-6efd834951b8">Smithsonian record</a> lists it as a comb jelly without a species name.
-            <br /><br />
-            The two animals have similar outlines. That alone can’t tell us whether they’re related or whether either is new to science.
-          </figcaption>
-        </figure>
-      </div>
-    </div>
-  );
-}
-
 export default function Abyss() {
   return (
-    <article style={{ font: '1.0625rem/1.72 Georgia, serif', color: '#333b3b' }}>
+    <article className="abyss">
       <style>{styles}</style>
-      <p style={label}>Abyss · Exploration</p>
-      <h1 style={{ font: 'clamp(2rem, 5vw, 2.6rem)/1.14 Georgia, serif', letterSpacing: '-.025em', color: '#142f37', marginBottom: '1.2rem' }}>
-        What if a species new to science is already on camera?
-      </h1>
-      <p style={paragraph}>
-        I built Abyss to search old deep-sea dives for animals we still can’t put a name to. I’m using AI to see if something filmed for a few seconds on one dive turns up again somewhere else.
-      </p>
-      <DiveViewer />
-      <p style={{ ...small, fontSize: '0.78rem' }}>Images courtesy of NOAA Ocean Exploration · Dives EX2503 and EX2304</p>
-      <div className="abyss-actions">
-        <a className="abyss-primary" href={observatory + "#search/8-80"}>Try the AI search →</a>
-        <a style={link} href={observatory + "film.mp4"}>Watch the 36s film</a>
+      <p className="overline">Abyss · Deep-sea observatory</p>
+      <h1>Searching the deep sea for species new to science</h1>
+      <p>I built ABYSS to search for an animal before we know its name. AI compares video from one dive with photographs from others, looking for sightings that might be years apart.</p>
+      <div className="pairing">
+        <figure>
+          <video controls playsInline muted preload="metadata" poster={observatory + "moments/comb-jelly.jpg"} src={observatory + "moments/comb-jelly.mp4"} aria-label="Forty seconds of NOAA video showing a transparent comb jelly">
+            <a href={observatory + "moments/comb-jelly.mp4"}>Comb jelly footage</a>
+          </video>
+          <figcaption><span>Video · 2025</span>North Pacific · Dive 08</figcaption>
+        </figure>
+        <figure>
+          <a href={observatory + "#frame/1-206"}>
+            <img src={observatory + "d1/f206.jpg"} alt="Two lobes and curved bands on a transparent animal off Kodiak, Alaska" />
+          </a>
+          <figcaption><span>AI match · 2023</span>Off Kodiak, Alaska · Dive 01</figcaption>
+        </figure>
       </div>
-      <h2 style={label}>Two more encounters</h2>
-      <details className="abyss-story">
-        <summary>
-          <img src={observatory + "f210.jpg"} loading="lazy" alt="" />
-          <span><small>699 m · Open question</small>What’s curled up in the dark?</span>
-        </summary>
-        <p>Those feathery branches are part of a colony called a siphonophore. The dive team wondered whether it might be an undescribed species of <em>Apolemia</em>. They didn’t collect a specimen. A clearer view of those repeating branches on another dive could help.</p>
-        <p><a style={link} href={observatory + "#frame/8-210"}>Watch the encounter</a> · <a style={link} href={observatory + "#search/8-210"}>Look for a match</a></p>
-      </details>
-      <details className="abyss-story" style={{borderBottom:'1px solid #d6d7ce'}}>
-        <summary>
-          <img src={observatory + "f235.jpg"} loading="lazy" alt="" />
-          <span><small>703 m · Identified</small>The squid that already had a name</span>
-        </summary>
-        <p>The team thought this glass squid might be new to science. They collected it, and the sample number led me to a <a style={link} href="https://n2t.net/ark:/65665/3d81a351f-defb-4e35-a5d8-87f481bf58c7">museum record</a>. It’s <em>Sandalops melancholicus</em>, a species described in 1906.</p>
-        <p><a style={link} href={observatory + "#frame/8-235"}>Follow the specimen from dive to museum →</a></p>
-      </details>
-      <h2 style={{ ...label, marginTop: '2.25rem' }}>Abstract</h2>
-      <p style={paragraph}>
-        Abyss brings together 1,273 photos from three NOAA dives in the North Pacific. A computer vision model called DINOv2 compares 815 of them, all taken by the main camera at depths of at least 100 metres. You can search for a lookalike or <a style={link} href={observatory + "#unusual"}>review the images that stand out most</a>.
-      </p>
-      <p style={paragraph}>
-        One of the strangest images turned out to be a camera test chart. That’s why I check the dive footage, the scientists’ notes and museum records before treating a match as a lead. Confirming a new species takes a specialist.
-      </p>
-      <details className="abyss-story">
-        <summary>How did the first experiment go?</summary>
-        <p>Before trying AI image search, I tested a simpler idea on two dives. Would looking for sharp edges near the centre of a photo help me find more animals?</p>
-        <p>I mixed 20 photos chosen by that filter with 20 chosen at random. An AI assistant saw clear signs of animals in 15 of the filtered photos and 13 of the random ones. The difference could easily be down to chance.</p>
-        <p><a style={link} href={observatory + "#test"}>Try the same 40 photos →</a></p>
-      </details>
-      <p style={small}>Today the search uses recorded dives. My next step is to test it on a fresh dive with independent reviewers. Eventually I’d like to watch live underwater cameras for fleeting sightings like these.</p>
-      <div className="abyss-actions">
-        <a style={link} href={observatory + "#methods"}>Methods and sources</a>
-        <a style={link} href={observatory + "#archive"}>Browse the archive</a>
+      <p className="source">Footage and photograph courtesy of NOAA Ocean Exploration.</p>
+      <h2 style={{ marginTop: '1.65rem' }}>One photograph kept coming back</h2>
+      <p>For 40 seconds, the AI sampled the comb jelly video once a second. Each time, it ranked the same photograph from Alaska first among 484 images. Both animals have curved bands along a transparent body.</p>
+      <p className="study">NOAA collected the comb jelly in 2025. The <a className="textLink" href="https://n2t.net/ark:/65665/375d2827d-c449-4928-90e4-6efd834951b8">Smithsonian catalogue</a> lists it without a species name. Whether the two animals belong to the same species remains unresolved.</p>
+      <div className="actions">
+        <a className="primary" href={observatory + "#video/80/27"}>View the AI analysis →</a>
+        <a className="textLink" href={observatory + "film.mp4"}>Watch the short film</a>
       </div>
+      <section className="section">
+        <p className="overline">How the search works</p>
+        <dl>
+          <div><dt>Scan</dt><dd>ABYSS takes one frame per second from recorded dives.</dd></div>
+          <div><dt>Compare</dt><dd>A vision model called DINOv2 compares shapes and textures across dives, even when the animals have no labels.</dd></div>
+          <div><dt>Follow up</dt><dd>I check recurring matches against the footage, dive logs and museum records. A taxonomist would need to establish whether a species is new.</dd></div>
+        </dl>
+      </section>
+      <section>
+        <p className="overline">Project abstract</p>
+        <h2>The first video search</h2>
+        <p>ABYSS analyzed 11 minutes and 16 seconds of footage from eight selected encounters. It compared 676 frames with photographs from two other dives. The search shows how often a visual match persists as the camera moves.</p>
+        <p className="study">The dive teams had already spotted these animals. The project currently uses archived footage. The next step is to test how well it finds overlooked animals in an unedited dive.</p>
+        <div className="actions">
+          <a className="textLink" href={observatory + "#leads"}>Unresolved sightings</a>
+          <a className="textLink" href={observatory + "#methods"}>Methods and sources</a>
+        </div>
+      </section>
       <ClosingTile slug="abyss" />
       <BackLink />
     </article>
