@@ -257,6 +257,41 @@ export const tiles = {
     `,
   },
 
+  abyss: {
+    name: "Abyss",
+    oneLiner: "What did the camera see that we missed?",
+    tag: "11 · EXPLORATION",
+    verb: "Open the observatory",
+    sub: "Two dives in the North Pacific",
+    href: "https://abyss-expedition-lab.familiarlamp32.chatgpt.site/",
+    external: true,
+    bg: "#0C2034",
+    color: "#E2F3F4",
+    tagColor: "#B5D9DD",
+    subColor: "#B5D9DD",
+    glyph: `
+      <g fill="#B5E5EC" opacity=".45">
+        <circle cx="87" cy="147" r="2"/><circle cx="318" cy="120" r="1.5"/>
+        <circle cx="274" cy="53" r="1.3"/><circle cx="97" cy="225" r="1.5"/>
+        <circle cx="325" cy="212" r="2.2"/><circle cx="292" cy="260" r="1.2"/>
+        <circle cx="142" cy="66" r="1.6"/><circle cx="75" cy="251" r="1"/>
+        <circle cx="263" cy="133" r="1.4"/><circle cx="43" cy="188" r="1.5"/>
+      </g>
+      <g transform="translate(207 178) rotate(12)">
+        <path d="M0 -87 C-78 -108 -84 78 -9 95 Q0 97 9 95 C84 78 78 -108 0 -87Z" fill="#63B8C2" fill-opacity=".08" stroke="#90D1DF" stroke-width="1.6" stroke-opacity=".7"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M-9 -87 C-44 -81 -52 63 -9 94 M9 -87 C44 -81 52 63 9 94" stroke="#A3DCE4" stroke-width="2.7" stroke-dasharray=".8 5"/>
+          <path d="M-10 -81 C-20 -33 -28 42 -8 91 M10 -81 C20 -33 28 42 8 91" stroke="#759CAB" stroke-width="1.5"/>
+          <path d="M0 -78 V-10" stroke="#A3C4C9" stroke-width="1.6"/>
+          <path d="M-42 -52 Q-58 -16 -48 25 M42 -52 Q58 -16 48 25" stroke="#78E3DA" stroke-width="3.2" stroke-dasharray=".6 6"/>
+          <path d="M-47 31 Q-42 50 -31 67 M47 31 Q42 50 31 67" stroke="#E9BF83" stroke-width="2.8" stroke-dasharray=".5 6"/>
+        </g>
+        <path d="M0 -20 C-9 -2 -1 63 0 73 C1 63 9 -2 0 -20Z" fill="#F08769" opacity=".88"/>
+        <path d="M-5 -14 Q-12 -31 -23 -33 C-12 -9 -28 4 -14 14 Q-4 18 -10 1 Q-1 -6 -5 -14Z M5 -14 Q12 -31 23 -33 C12 -9 28 4 14 14 Q4 18 10 1 Q1 -6 5 -14Z" fill="#D6F1F4"/>
+      </g>
+    `,
+  },
+
   signal: {
     name: "Send a signal",
     oneLiner: "Working on something nearby? Let’s talk.",

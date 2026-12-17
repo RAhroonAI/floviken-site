@@ -1,3 +1,5 @@
+import { tiles } from "./_components/tile-data";
+
 export const metadata = {
   alternates: { canonical: "https://floviken.se/" },
 };
@@ -48,6 +50,7 @@ const statusBase = {
 const artBase = { position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none' };
 
 export default function Home() {
+  const abyss = tiles.abyss;
   return (
     <main style={{
       minHeight: '100vh',
@@ -330,6 +333,21 @@ export default function Home() {
           <div style={{ ...statusBase, color: '#A8937A' }}>Live</div>
         </a>
 
+        <a className="tile" href="/abyss" style={{ ...tileBase, background: abyss.bg }}>
+          <div style={artBase} aria-hidden="true">
+            <svg width="100%" height="100%" viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice"
+              dangerouslySetInnerHTML={{ __html: abyss.glyph }} />
+          </div>
+          <div style={{ ...innerBase, color: abyss.color }}>
+            <div>
+              <div style={tagStyle}>11</div>
+              <div style={nameStyle}>{abyss.name}</div>
+            </div>
+            <div style={lineStyle}>{abyss.oneLiner}</div>
+          </div>
+          <div style={{ ...statusBase, color: abyss.tagColor }}>Exploration</div>
+        </a>
+
         <a className="tile" href="/signal" style={{ ...tileBase, background: '#14323A' }}>
           <div style={artBase}>
             <svg width="100%" height="100%" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice">
@@ -372,7 +390,7 @@ export default function Home() {
         margin: '0 auto',
         padding: '0 2rem 2.5rem',
       }}>
-        Experiments run against a synthetic chart. Not clinical software, and not used in patient care.
+        Clinical chart experiments use synthetic records. Not clinical software, and not used in patient care.
       </p>
     </main>
   );

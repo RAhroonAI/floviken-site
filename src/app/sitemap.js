@@ -21,6 +21,7 @@ const routes = [
   { path: "/scribe", priority: 0.7 },
   { path: "/reserve", priority: 0.7 },
   { path: "/reserve/run", priority: 0.5 },
+  { path: "/abyss", priority: 0.7 },
   { path: "/signal", priority: 0.5 },
 ];
 
