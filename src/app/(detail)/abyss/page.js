@@ -2,7 +2,7 @@ import { tileMetadata, tiles } from "@/app/_components/tile-data";
 import { ClosingTile, BackLink } from "@/app/_components/ActionTile";
 
 export const metadata = tileMetadata("abyss", {
-  description: "ABYSS uses AI to compare deep-sea video with photographs from other dives, searching for animals that scientists have yet to identify.",
+  description: "ABYSS uses AI to search deep-sea footage for animals that scientists have yet to identify. Explore the original dives and compare sightings years apart.",
 });
 
 const observatory = tiles.abyss.href;
@@ -46,43 +46,41 @@ export default function Abyss() {
     <article className="abyss">
       <style>{styles}</style>
       <p className="overline">Abyss · Deep-sea observatory</p>
-      <h1>Searching the deep sea for species new to science</h1>
-      <p>I built ABYSS to search for an animal before we know its name. AI compares video from one dive with photographs from others, looking for sightings that might be years apart.</p>
-      <div className="pairing">
-        <figure>
-          <video controls playsInline muted preload="metadata" poster={observatory + "moments/comb-jelly.jpg"} src={observatory + "moments/comb-jelly.mp4"} aria-label="Forty seconds of NOAA video showing a transparent comb jelly">
-            <a href={observatory + "moments/comb-jelly.mp4"}>Comb jelly footage</a>
-          </video>
-          <figcaption><span>Video · 2025</span>North Pacific · Dive 08</figcaption>
-        </figure>
-        <figure>
-          <a href={observatory + "#frame/1-206"}>
-            <img src={observatory + "d1/f206.jpg"} alt="Two lobes and curved bands on a transparent animal off Kodiak, Alaska" />
-          </a>
-          <figcaption><span>AI match · 2023</span>Off Kodiak, Alaska · Dive 01</figcaption>
-        </figure>
-      </div>
-      <p className="source">Footage and photograph courtesy of NOAA Ocean Exploration.</p>
-      <h2 style={{ marginTop: '1.65rem' }}>One photograph kept coming back</h2>
-      <p>For 40 seconds, the AI sampled the comb jelly video once a second. Each time, it ranked the same photograph from Alaska first among 484 images. Both animals have curved bands along a transparent body.</p>
-      <p className="study">NOAA collected the comb jelly in 2025. The <a className="textLink" href="https://n2t.net/ark:/65665/375d2827d-c449-4928-90e4-6efd834951b8">Smithsonian catalogue</a> lists it without a species name. Whether the two animals belong to the same species remains unresolved.</p>
+      <h1>A second look at the deep sea</h1>
+      <p>Scientists have recorded thousands of hours of deep-sea video. We’re using AI to look again for life that may have gone unidentified.</p>
       <div className="actions">
-        <a className="primary" href={observatory + "#video/80/27"}>View the AI analysis →</a>
+        <a className="primary" href={observatory}>Explore the observatory</a>
         <a className="textLink" href={observatory + "film.mp4"}>Watch the short film</a>
       </div>
-      <section className="section">
-        <p className="overline">How the search works</p>
-        <dl>
-          <div><dt>Scan</dt><dd>ABYSS takes one frame per second from recorded dives.</dd></div>
-          <div><dt>Compare</dt><dd>A vision model called DINOv2 compares shapes and textures across dives, even when the animals have no labels.</dd></div>
-          <div><dt>Follow up</dt><dd>I check recurring matches against the footage, dive logs and museum records. A taxonomist would need to establish whether a species is new.</dd></div>
-        </dl>
-      </section>
       <section>
-        <p className="overline">Project abstract</p>
-        <h2>The first video search</h2>
-        <p>ABYSS analyzed 11 minutes and 16 seconds of footage from eight selected encounters. It compared 676 frames with photographs from two other dives. The search shows how often a visual match persists as the camera moves.</p>
-        <p className="study">The dive teams had already spotted these animals. The project currently uses archived footage. The next step is to test how well it finds overlooked animals in an unedited dive.</p>
+        <h2>Two dives, two years apart</h2>
+        <div className="pairing">
+          <figure>
+            <video controls playsInline muted preload="metadata" poster={observatory + "moments/comb-jelly.jpg"} src={observatory + "moments/comb-jelly.mp4"} aria-label="Forty seconds of NOAA video showing a transparent comb jelly">
+              <a href={observatory + "moments/comb-jelly.mp4"}>Comb jelly footage</a>
+            </video>
+            <figcaption><span>Video · 2025</span>North Pacific · Dive 08</figcaption>
+          </figure>
+          <figure>
+            <a href={observatory + "#frame/1-206"}>
+              <img src={observatory + "d1/f206.jpg"} alt="Two lobes and curved bands on a transparent animal off Kodiak, Alaska" />
+            </a>
+            <figcaption><span>Closest photo · 2023</span>Off Kodiak, Alaska · Dive 01</figcaption>
+          </figure>
+        </div>
+        <p className="source">Video and photograph courtesy of NOAA Ocean Exploration.</p>
+        <p className="study">ABYSS compared 40 frames of this comb jelly, one per second, with 484 photos from other dives. All 40 pointed to the same photo from Alaska.</p>
+        <p className="study">NOAA collected the comb jelly in 2025. The <a className="textLink" href="https://n2t.net/ark:/65665/375d2827d-c449-4928-90e4-6efd834951b8">Smithsonian catalogue</a> still leaves its species unnamed. The two animals look alike, but we don’t yet know if they’re the same species.</p>
+        <p className="study"><a className="textLink" href={observatory + "#video/80/27"}>See the comparison second by second</a></p>
+      </section>
+      <section className="section">
+        <h2>How the search works</h2>
+        <dl>
+          <div><dt>Scan</dt><dd>AI scans recorded dives for details as faint as the outline of a transparent animal.</dd></div>
+          <div><dt>Compare</dt><dd>ABYSS compares shapes and textures across dives, even when the animals have no labels.</dd></div>
+          <div><dt>Check</dt><dd>We check dive logs and museum records. It takes a specialist to establish whether a species is new.</dd></div>
+        </dl>
+        <p>Explore eight NOAA clips from the North Pacific, including three sightings the dive team flagged for further study.</p>
         <div className="actions">
           <a className="textLink" href={observatory + "#leads"}>Unresolved sightings</a>
           <a className="textLink" href={observatory + "#methods"}>Methods and sources</a>

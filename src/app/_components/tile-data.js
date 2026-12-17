@@ -259,7 +259,7 @@ export const tiles = {
 
   abyss: {
     name: "Abyss",
-    oneLiner: "Using AI to search deep-sea video for undescribed species.",
+    oneLiner: "An AI search for unknown life in the deep sea.",
     tag: "11 · EXPLORATION",
     verb: "Open the observatory",
     sub: "AI video analysis · North Pacific",
