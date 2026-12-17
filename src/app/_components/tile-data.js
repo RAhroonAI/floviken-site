@@ -259,10 +259,10 @@ export const tiles = {
 
   abyss: {
     name: "Abyss",
-    oneLiner: "What did the camera see that we missed?",
+    oneLiner: "Using AI to search deep-sea video for undescribed species.",
     tag: "11 · EXPLORATION",
     verb: "Open the observatory",
-    sub: "Explore three dives with AI",
+    sub: "AI video analysis · North Pacific",
     href: "https://abyss-expedition-lab.familiarlamp32.chatgpt.site/",
     external: true,
     bg: "#0C2034",
