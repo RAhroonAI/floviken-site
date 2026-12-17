@@ -262,7 +262,7 @@ export const tiles = {
     oneLiner: "What did the camera see that we missed?",
     tag: "11 · EXPLORATION",
     verb: "Open the observatory",
-    sub: "Two dives in the North Pacific",
+    sub: "Explore three dives with AI",
     href: "https://abyss-expedition-lab.familiarlamp32.chatgpt.site/",
     external: true,
     bg: "#0C2034",
