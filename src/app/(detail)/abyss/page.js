@@ -23,23 +23,29 @@ export default function Abyss() {
         What did the camera see that we missed?
       </h1>
       <p style={paragraph}>
-        At 1,203 metres below the surface of the North Pacific, two white shapes drift across the screen. Look closely and you can trace the outline of a nearly transparent comb jelly around them.
+        I built Abyss to see whether AI can help us spot animals we might have missed in deep-sea footage. Could one of them be a species new to science?
       </p>
       <p style={paragraph}>
-        The dive team saw it too. They collected a specimen and flagged it as potentially new to science. Following that sighting from <a style={link} href={observatory + "#frame/8-80"}>frame 80</a> to the <a style={link} href="https://n2t.net/ark:/65665/375d2827d-c449-4928-90e4-6efd834951b8">Smithsonian collection</a> gave me a way to test an idea. Could AI help us notice other animals hiding in old dive footage?
+        Take a look at <a style={link} href={observatory + "#frame/8-80"}>frame 80</a>. At first, you might see just two white shapes floating in the dark. Look closely and you can trace the outline of a single animal around them. It’s a nearly transparent comb jelly.
+      </p>
+      <p style={paragraph}>
+        The NOAA dive team spotted this jelly 1,203 metres below the surface of the North Pacific. They collected a specimen and flagged it as a possible new species. The <a style={link} href="https://n2t.net/ark:/65665/375d2827d-c449-4928-90e4-6efd834951b8">Smithsonian record</a> lists it as a comb jelly without a species name. Whether it’s new to science is still an open question.
       </p>
       <h2 style={{ ...label, marginTop: '2rem' }}>Abstract</h2>
       <p style={paragraph}>
-        Abyss brings together 1,037 archived images from two NOAA Ocean Exploration dives, video clips, sensor readings and expedition logs. The first experiment asks whether reviewing images with strong contrast near the centre helps us find more animals.
+        When you have hundreds of dive photos and time to look at just 20, how do you choose?
       </p>
       <p style={paragraph}>
-        From 698 eligible images, I compared 20 selected for detail with 20 chosen at random. An AI assistant judged an animal clearly visible in 15 of the 20 selected images and 13 of the 20 random images. Two camera test charts also scored highly. That small difference could be chance. The next test needs independent reviewers and another dive.
+        I tested a simple filter on photos from <a style={link} href="https://www.ncei.noaa.gov/waf/okeanos-rov-cruises/ex2503/">two NOAA dives</a>. It picked 20 photos with sharp edges near the centre of the image. I mixed those with 20 photos chosen at random. An AI assistant then reviewed all 40 for clearly visible animals.
       </p>
       <p style={paragraph}>
-        You can repeat the test in the observatory. Try spotting an animal before you read the dive notes, then see what the crew recorded at that moment.
+        The AI reported seeing animals in <strong>15 of 20</strong> filtered photos and <strong>13 of 20</strong> randomly chosen photos. That small difference could be due to chance. The filter also picked two camera test charts. They have sharp edges too.
+      </p>
+      <p style={paragraph}>
+        <a style={link} href={observatory + "#test"}>Rate the same 40 photos</a> and compare your results with the AI’s.
       </p>
       <p style={small}>
-        Independent pilot using <a style={link} href="https://www.ncei.noaa.gov/waf/okeanos-rov-cruises/ex2503/">NOAA expedition EX2503</a>. The search uses archived footage. Live monitoring is a future goal. Abyss has not confirmed a new species.
+        Abyss currently uses archived footage. Next, I’d like to repeat the test with independent reviewers on a different dive. My longer-term goal is to monitor live underwater cameras.
       </p>
       <div style={{ ...small, display: 'flex', flexWrap: 'wrap', gap: '10px 24px', marginTop: '1.25rem' }}>
         <a style={link} href={observatory + "film.mp4"}>Watch the 36-second film</a>
