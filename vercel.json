@@ -1,11 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p floviken-offline && echo 'Service Unavailable' > floviken-offline/offline.txt",
+  "outputDirectory": "floviken-offline",
   "routes": [
     {
       "src": "/.*",
+      "dest": "/offline.txt",
       "status": 503,
       "headers": {
-        "Cache-Control": "no-store"
+        "Cache-Control": "no-store",
+        "X-Robots-Tag": "noindex"
       }
     }
   ]
