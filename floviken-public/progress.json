@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-25",
+  "labs": {
+    "echo": {
+      "lastDate": "2026-12-25"
+    },
+    "liver": {
+      "lastDate": "2026-12-25"
+    },
+    "lens": {
+      "lastDate": null
+    },
+    "signal": {
+      "lastDate": null
+    },
+    "reserve": {
+      "lastDate": null
+    },
+    "firstlight": {
+      "lastDate": null
+    },
+    "vital": {
+      "lastDate": null
+    },
+    "breath": {
+      "lastDate": null
+    },
+    "pathways": {
+      "lastDate": null
+    },
+    "mirage": {
+      "lastDate": null
+    }
+  }
+}
