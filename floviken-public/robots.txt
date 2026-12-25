@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://floviken.se/sitemap.xml
