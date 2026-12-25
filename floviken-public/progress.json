@@ -12,44 +12,44 @@
       "reports": 1
     },
     "lens": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Data feasibility",
+      "reports": 1
     },
     "signal": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Data feasibility",
+      "reports": 1
     },
     "reserve": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Prior art & novelty",
+      "reports": 1
     },
     "firstlight": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Data feasibility",
+      "reports": 1
     },
     "vital": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Prior art & novelty",
+      "reports": 1
     },
     "breath": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Data feasibility",
+      "reports": 1
     },
     "pathways": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Prior art & novelty",
+      "reports": 1
     },
     "mirage": {
-      "lastDate": null,
-      "phase": "Question defined",
-      "reports": 0
+      "lastDate": "2026-12-25",
+      "phase": "Prior art & novelty",
+      "reports": 1
     }
   }
 }
