@@ -2,34 +2,54 @@
   "updated": "2026-12-25",
   "labs": {
     "echo": {
-      "lastDate": "2026-12-25"
+      "lastDate": "2026-12-25",
+      "phase": "Prior art & novelty",
+      "reports": 1
     },
     "liver": {
-      "lastDate": "2026-12-25"
+      "lastDate": "2026-12-25",
+      "phase": "Prior art & novelty",
+      "reports": 1
     },
     "lens": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "signal": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "reserve": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "firstlight": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "vital": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "breath": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "pathways": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     },
     "mirage": {
-      "lastDate": null
+      "lastDate": null,
+      "phase": "Question defined",
+      "reports": 0
     }
   }
 }
