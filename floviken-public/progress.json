@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "labs": {
     "echo": {
-      "lastDate": "2026-12-25",
-      "phase": "Prior art & novelty",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Data feasibility",
+      "reports": 2
     },
     "liver": {
-      "lastDate": "2026-12-25",
-      "phase": "Prior art & novelty",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Data feasibility",
+      "reports": 2
     },
     "lens": {
-      "lastDate": "2026-12-25",
-      "phase": "Data feasibility",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Evidence review",
+      "reports": 2
     },
     "signal": {
-      "lastDate": "2026-12-25",
-      "phase": "Data feasibility",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Evidence review",
+      "reports": 2
     },
     "reserve": {
-      "lastDate": "2026-12-25",
-      "phase": "Prior art & novelty",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Data feasibility",
+      "reports": 2
     },
     "firstlight": {
-      "lastDate": "2026-12-25",
-      "phase": "Data feasibility",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Experiment recorded",
+      "reports": 2
     },
     "vital": {
-      "lastDate": "2026-12-25",
-      "phase": "Prior art & novelty",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Evidence review",
+      "reports": 2
     },
     "breath": {
-      "lastDate": "2026-12-25",
-      "phase": "Data feasibility",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Experiment recorded",
+      "reports": 2
     },
     "pathways": {
-      "lastDate": "2026-12-25",
+      "lastDate": "2026-12-26",
       "phase": "Prior art & novelty",
-      "reports": 1
+      "reports": 2
     },
     "mirage": {
-      "lastDate": "2026-12-25",
-      "phase": "Prior art & novelty",
-      "reports": 1
+      "lastDate": "2026-12-26",
+      "phase": "Experiment recorded",
+      "reports": 2
     }
   }
 }
