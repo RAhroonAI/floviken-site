@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "labs": {
     "echo": {
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "phase": "Data feasibility",
-      "reports": 7
+      "reports": 8
     },
     "liver": {
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "phase": "Data feasibility",
-      "reports": 7
+      "reports": 8
     },
     "lens": {
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "phase": "Data feasibility",
-      "reports": 7
+      "reports": 8
     },
     "signal": {
-      "lastDate": "2026-12-31",
-      "phase": "Evidence review",
-      "reports": 7
+      "lastDate": "2027-01-01",
+      "phase": "Data feasibility",
+      "reports": 8
     },
     "reserve": {
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "phase": "Data feasibility",
-      "reports": 7
+      "reports": 8
     },
     "firstlight": {
-      "lastDate": "2026-12-31",
-      "phase": "Data feasibility",
-      "reports": 7
+      "lastDate": "2027-01-01",
+      "phase": "Evidence review",
+      "reports": 8
     },
     "vital": {
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "phase": "Data feasibility",
-      "reports": 7
+      "reports": 8
     },
     "breath": {
-      "lastDate": "2026-12-31",
-      "phase": "Evidence review",
-      "reports": 7
+      "lastDate": "2027-01-01",
+      "phase": "Data feasibility",
+      "reports": 8
     },
     "pathways": {
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "phase": "Data feasibility",
-      "reports": 7
+      "reports": 8
     },
     "mirage": {
-      "lastDate": "2026-12-31",
-      "phase": "Experiment recorded",
-      "reports": 7
+      "lastDate": "2027-01-01",
+      "phase": "Evidence review",
+      "reports": 8
     }
   }
 }
